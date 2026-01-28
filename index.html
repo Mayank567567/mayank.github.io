@@ -64,23 +64,10 @@
         .animate-scale-in {
             animation: scaleIn 0.5s ease-out forwards;
         }
-        /* Background image handled via pseudo-element so we can control image opacity separately from the overlay/pattern */
-        body::before {
-            content: "";
-            position: fixed;
-            inset: 0;
-            background-image: url('https://cdn.pixabay.com/photo/2016/11/29/05/45/minecraft-1867177_960_720.jpg');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            opacity: 0.7; /* 70% image visibility */
-            z-index: -2; /* behind the subtle pattern (z -1) but behind content/overlay */
-            pointer-events: none;
-        }
     </style>
 </head>
-<body class="font-sans antialiased text-foreground relative z-0">
-    <div class="fixed inset-0" style="background-color: rgba(0,0,0,0.20); z-index: 10;"></div>
+<body class="font-sans antialiased text-foreground relative z-0" style="background-image: url('https://cdn.pixabay.com/photo/2016/11/29/05/45/minecraft-1867177_960_720.jpg'); background-size: cove[...]
+    <div class="fixed inset-0 bg-black/50 z-10"></div>
     <div class="relative z-20">
     <header class="border-b border-border bg-background sticky top-0 z-50">
         <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
@@ -106,7 +93,7 @@
             <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 text-balance leading-tight">Full Stack & Minecraft Developer</h1>
             <p class="text-lg sm:text-xl text-muted-foreground mb-8 max-w-2xl text-balance leading-relaxed">Building immersive experiences in Minecraft and on the Web</p>
             <div class="flex flex-col sm:flex-row gap-4">
-                <a class="inline-flex items-center justify-center px-8 py-4 border-2 border-foreground text-foreground font-semibold rounded-lg hover:bg-foreground/10 hover:shadow-lg transition-al[...]  
+                <a class="inline-flex items-center justify-center px-8 py-4 border-2 border-foreground text-foreground font-semibold rounded-lg hover:bg-foreground/10 hover:shadow-lg transition-al[...]
             </div>
         </div>
     </section>
@@ -116,8 +103,8 @@
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
                 <div class="lg:col-span-2">
                     <div class="space-y-6">
-                        <p class="text-lg text-muted-foreground leading-relaxed">I'm a full-stack developer with a deep passion for the Minecraft ecosystem. I specialize in building custom plugin[...]</p>
-                        <p class="text-lg text-muted-foreground leading-relaxed">With experience at top servers like KyroMC, I bring a unique blend of game design intuition and technical expertis[...]</p>
+                        <p class="text-lg text-muted-foreground leading-relaxed">I'm a full-stack developer with a deep passion for the Minecraft ecosystem. I specialize in building custom plugin[...]
+                        <p class="text-lg text-muted-foreground leading-relaxed">With experience at top servers like KyroMC, I bring a unique blend of game design intuition and technical expertis[...]
                     </div>
                 </div>
                 <div class="card-elevated border border-border/50 rounded-lg p-6 h-fit">
@@ -143,7 +130,7 @@
                         <span class="text-sm text-muted-foreground font-medium">Present</span>
                     </div>
                     <p class="text-sm font-semibold text-muted-foreground/80 mb-3">KyroMC</p>
-                    <p class="text-muted-foreground leading-relaxed">Developing custom plugins and managing server infrastructure. Creating immersive experiences for players. <a href="https://dis[...]</p>
+                    <p class="text-muted-foreground leading-relaxed">Developing custom plugins and managing server infrastructure. Creating immersive experiences for players. <a href="https://dis[...] 
                 </div>
             </div>
         </div>
@@ -156,22 +143,22 @@
                 <div class="card-elevated border border-border/50 rounded-lg p-6 hover:border-foreground/30 transition-all duration-300 animate-fade-in-up opacity-0">
                     <h3 class="text-lg font-bold text-foreground mb-5">Frontend</h3>
                     <div class="flex flex-wrap gap-3">
-                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">JavaScri[...]  
+                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">JavaScri[...] 
                     </div>
                 </div>
                 <div class="card-elevated border border-border/50 rounded-lg p-6 hover:border-foreground/30 transition-all duration-300 animate-fade-in-up opacity-0">
                     <h3 class="text-lg font-bold text-foreground mb-5">Backend</h3>
                     <div class="flex flex-wrap gap-3">
-                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">Java</span>
+                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">Java</sp[...] 
                     </div>
                 </div>
                 <div class="card-elevated border border-border/50 rounded-lg p-6 hover:border-foreground/30 transition-all duration-300 animate-fade-in-up opacity-0">
                     <h3 class="text-lg font-bold text-foreground mb-5">Tools & Platforms</h3>
                     <div class="flex flex-wrap gap-3">
-                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">Git</span>
-                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">Docker</span>
-                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">GitHub</span>
-                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">Minecraf[...]  
+                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">Git</spa[...] 
+                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">Docker</[...
+                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">GitHub</[...
+                        <span class="px-4 py-2 bg-muted/50 text-foreground rounded-full text-sm font-medium hover:bg-muted/80 transition-colors cursor-default animate-scale-in opacity-0">Minecraf[...] 
                     </div>
                 </div>
             </div>
@@ -184,9 +171,9 @@
                 <p class="text-muted-foreground mb-12 max-w-md">Feel free to reach out via social platforms</p>
                 <p class="text-muted-foreground mb-6">Discord: mayank565</p>
                 <div class="flex gap-6">
-                    <a href="https://discord.com/users/mayank565" target="_blank" rel="noopener noreferrer" class="w-12 h-12 flex items-center justify-center border border-border rounded-lg hover[...]  
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoi[...]  
-                            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077[...]  
+                    <a href="https://discord.com/users/mayank565" target="_blank" rel="noopener noreferrer" class="w-12 h-12 flex items-center justify-center border border-border rounded-lg hover[...]
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoi[...] 
+                            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 [...] 
                             <path d="M9 18c-4.51 2-5-2-7-2"/>
                         </svg>
                     </a>
